@@ -49,44 +49,7 @@ The original spectrogram shows broadband noise extending to high frequencies for
 - MATLAB (R2019b or later recommended)
 - Signal Processing Toolbox (required for `filterDesigner`, `spectrogram`, and `pwelch`)
  
-## Usage
- 
-1. Clone the repository:
-```bash
-git clone https://github.com/<your-username>/<your-repo>.git
-cd <your-repo>
-```
-2. Place your audio file in the project folder (or update the filename in the script).
-3. Open MATLAB and run the main script:
-```matlab
-main
-```
-4. The script will:
-   - Load and plot the original audio signal
-   - Compute and plot the FFT, PSD, and spectrograms
-   - Apply the designed filter
-   - Plot the filtered signal and its analysis for comparison
-5. To modify the filter, open the designer and adjust the parameters:
-```matlab
-filterDesigner
-```
- 
-## Project Structure
- 
-```
-.
-├── main.m              % Main analysis and filtering script
-├── audio/              % Input audio files
-├── images/             % Result plots used in this README
-└── README.md
-```
- 
-> Update this section to match your actual file names.
- 
 ## Conclusion
  
 The project demonstrates a practical use of digital filtering for audio. By combining spectrogram, PSD, and FFT analysis to locate noise, and then tuning a filter's poles and zeros, high-frequency noise is substantially reduced while the main audio content remains intact, improving quality in noisy recordings.
- 
-## License
- 
-This project is licensed under the MIT License. See `LICENSE` for details.
+
